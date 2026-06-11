@@ -53,7 +53,8 @@ private static final double PI=Math.PI;
 
     @Override
     public String toString() {
-        return "Circulo{" + "radio=" + radio + '}';
+        return "Circulo{\nRadio: "+radio+"\ndiametro: "+getDiametro()+"\nCircunferencia: "+getPerimetro()+"\narea: "+getArea()+"\n}";
+
     }
     
    
