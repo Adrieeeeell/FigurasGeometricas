@@ -16,6 +16,6 @@ public class Isoseles extends Triangulo{
         return ladoC*(Math.sqrt(4*Math.pow(ladoA,2)-Math.pow(ladoC,2))/4);
     }
     public String toString(){
-        return "\nTriangulo Equilatero"+"\nLadoA"+ladoA+"\nLadoB"+ladoB+"LadoC"+ladoC+"\nPerimetro"+getPerimetro()+"\nArea"+getArea();
+        return "\nTriangulo isosceles"+"\nLadoA"+ladoA+"\nLadoB"+ladoB+"LadoC"+ladoC+"\nPerimetro"+getPerimetro()+"\nArea"+getArea();
     }
 }

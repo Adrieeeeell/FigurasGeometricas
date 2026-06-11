@@ -21,7 +21,7 @@ public class Escaleno extends Triangulo{
 
     @Override
     public String toString() {
-         return "\nTriangulo Equilatero"+"\nLadoA"+ladoA+"\nLadoB"+ladoB+"LadoC"+ladoC+"\nPerimetro"+getPerimetro()+"\nArea"+getArea();
+         return "\nTriangulo Escaleno"+"\nLadoA"+ladoA+"\nLadoB"+ladoB+"LadoC"+ladoC+"\nPerimetro"+getPerimetro()+"\nArea"+getArea();
     }
     
 }

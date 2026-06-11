@@ -4,10 +4,43 @@
  */
 package Cuadrados;
 
+import figurasgeometricas.Figuras;
+
 /**
  *
  * @author Student
  */
-public class Rectangulo {
+public class Rectangulo extends Figuras {
+    protected double base;
+    protected double altura; 
+    private double calcularDiagonal(){
+   return Math.sqrt(Math.pow(base,2)+Math.pow(altura,2));     
+ }
+
+    public double getBase() {
+        return base;
+    }
+
+    public double getAltura() {
+        return altura;
+    }
     
+    public double getDiagonal(){
+        return calcularDiagonal();
+    }
+
+    public Rectangulo(double base, double altura) {
+        this.base = base;
+        this.altura = altura;
+    }
+    protected double calcularPerimetro(){
+        return base*2+altura*2;
+        
+    }
+    protected double calcularArea(){
+        return base*altura;
+    }
+    public String toString(){
+        return "\nRectangulo"+"\nBase"+base+"\nAltura"+altura+"\nPerimetro"+getPerimetro()+"\nArea"+getArea();
+    }
 }
