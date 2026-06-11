@@ -50,6 +50,11 @@ private static final double PI=Math.PI;
     public Circulo(double radio) {
         this.radio = radio;
     }
+
+    @Override
+    public String toString() {
+        return "Circulo{" + "radio=" + radio + '}';
+    }
     
    
 
