@@ -9,16 +9,15 @@ package figurasgeometricas;
  * @author Student
  */
 public abstract class Figuras {
-    protected double perimetro;
-    protected double area;
+
 
     public double getArea() {
-        return area;
+        return calcularArea();
     }
 
     public double getPerimetro() {
-        return perimetro;
+        return calcularPerimetro();
     }
-    public abstract double calcularPerimetro();
-    public abstract double calcularArea();
+    protected abstract double calcularPerimetro();
+    protected abstract double calcularArea();
 }
